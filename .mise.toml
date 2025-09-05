@@ -1,0 +1,12 @@
+[tools]
+python = "3.11"
+uv = "0.8.15"
+
+[env]
+# Environment variables for the project
+PYTHONPATH = "."
+
+[settings]
+# mise settings
+verbose = true
+asdf_compat = true
